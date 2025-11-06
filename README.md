@@ -27,8 +27,8 @@ Before running this project, make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd new1
+git clone https://github.com/manavagarwal123/Document-OCR-Captstone.git
+cd Document-OCR-Captstone
 ```
 
 ### 2. Install Backend Dependencies
@@ -281,4 +281,3 @@ For issues or questions, please open an issue on GitHub.
 ---
 
 **Note**: Make sure both backend and frontend servers are running simultaneously for the application to work properly.
-
